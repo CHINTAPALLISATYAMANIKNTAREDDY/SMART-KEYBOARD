@@ -1,0 +1,4 @@
+-keep class com.smartkeyboard.ime.** { *; }
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn okio.**

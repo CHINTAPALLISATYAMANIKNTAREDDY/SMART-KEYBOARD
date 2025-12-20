@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme -->
+    <color name="primary">#007AFF</color>
+    <color name="primary_dark">#0051D5</color>
+    <color name="secondary">#666666</color>
+    <color name="background">#F6F6F6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="key_background">#FFFFFF</color>
+    <color name="key_text">#000000</color>
+    <color name="suggestion_bg">#F0F0F0</color>
+    
+    <!-- Dark Theme -->
+    <color name="dark_background">#1C1C1E</color>
+    <color name="dark_key_background">#2C2C2E</color>
+    <color name="dark_key_text">#FFFFFF</color>
+    <color name="dark_suggestion_bg">#3A3A3C</color>
+    <color name="dark_primary">#0A84FF</color>
+</resources>
+

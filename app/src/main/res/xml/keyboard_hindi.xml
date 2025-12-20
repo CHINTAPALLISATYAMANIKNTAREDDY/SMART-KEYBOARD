@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    android:keyWidth="10%p"
+    android:keyHeight="60dp"
+    android:horizontalGap="2dp"
+    android:verticalGap="2dp">
+
+    <!-- Number Row -->
+    <Row>
+        <Key android:codes="49" android:keyLabel="1" />
+        <Key android:codes="50" android:keyLabel="2" />
+        <Key android:codes="51" android:keyLabel="3" />
+        <Key android:codes="52" android:keyLabel="4" />
+        <Key android:codes="53" android:keyLabel="5" />
+        <Key android:codes="54" android:keyLabel="6" />
+        <Key android:codes="55" android:keyLabel="7" />
+        <Key android:codes="56" android:keyLabel="8" />
+        <Key android:codes="57" android:keyLabel="9" />
+        <Key android:codes="48" android:keyLabel="0" />
+    </Row>
+
+    <Row>
+        <Key android:codes="2325" android:keyLabel="क" />
+        <Key android:codes="2326" android:keyLabel="ख" />
+        <Key android:codes="2327" android:keyLabel="ग" />
+        <Key android:codes="2328" android:keyLabel="घ" />
+        <Key android:codes="2330" android:keyLabel="च" />
+        <Key android:codes="2331" android:keyLabel="छ" />
+        <Key android:codes="2332" android:keyLabel="ज" />
+        <Key android:codes="2333" android:keyLabel="झ" />
+        <Key android:codes="2334" android:keyLabel="ञ" />
+        <Key android:codes="2335" android:keyLabel="ट" />
+    </Row>
+
+    <Row>
+        <Key android:codes="2336" android:keyLabel="ठ" />
+        <Key android:codes="2337" android:keyLabel="ड" />
+        <Key android:codes="2338" android:keyLabel="ढ" />
+        <Key android:codes="2339" android:keyLabel="ण" />
+        <Key android:codes="2340" android:keyLabel="त" />
+        <Key android:codes="2341" android:keyLabel="थ" />
+        <Key android:codes="2342" android:keyLabel="द" />
+        <Key android:codes="2343" android:keyLabel="ध" />
+        <Key android:codes="2344" android:keyLabel="न" />
+    </Row>
+
+    <Row>
+        <Key android:codes="2346" android:keyLabel="प" android:horizontalGap="5%p" />
+        <Key android:codes="2347" android:keyLabel="फ" />
+        <Key android:codes="2348" android:keyLabel="ब" />
+        <Key android:codes="2349" android:keyLabel="भ" />
+        <Key android:codes="2350" android:keyLabel="म" />
+        <Key android:codes="2351" android:keyLabel="य" />
+        <Key android:codes="2352" android:keyLabel="र" />
+        <Key android:codes="2354" android:keyLabel="ल" />
+        <Key android:codes="2357" android:keyLabel="व" />
+    </Row>
+
+    <Row>
+        <Key android:codes="-10" android:keyIcon="@drawable/ic_language" android:keyWidth="10%p" />
+        <Key android:codes="-15" android:keyIcon="@drawable/ic_mic" android:keyWidth="10%p" />
+        <Key android:codes="-12" android:keyIcon="@drawable/ic_clipboard" android:keyWidth="10%p" />
+        <Key android:codes="2358" android:keyLabel="श" />
+        <Key android:codes="2359" android:keyLabel="ष" />
+        <Key android:codes="2360" android:keyLabel="स" />
+        <Key android:codes="2361" android:keyLabel="ह" />
+        <Key android:codes="2325,2381,2359" android:keyLabel="क्ष" />
+        <Key android:codes="2340,2381,2352" android:keyLabel="त्र" />
+        <Key android:codes="2332,2381,2334" android:keyLabel="ज्ञ" />
+        <Key android:codes="-5" android:keyIcon="@android:drawable/ic_input_delete" 
+             android:keyWidth="15%p" android:isRepeatable="true" />
+    </Row>
+
+    <Row android:rowEdgeFlags="bottom">
+        <Key android:codes="-11" android:keyIcon="@drawable/ic_translate" android:keyWidth="15%p" />
+        <Key android:codes="2306" android:keyLabel="ं" android:keyWidth="10%p" />
+        <Key android:codes="2307" android:keyLabel="ः" android:keyWidth="10%p" />
+        <Key android:codes="32" android:keyLabel="Space" android:keyWidth="38%p" android:isRepeatable="true" />
+        <Key android:codes="46" android:keyLabel="." android:keyWidth="10%p" />
+        <Key android:codes="-4" android:keyLabel="↵" android:keyWidth="17%p" />
+    </Row>
+
+</Keyboard>

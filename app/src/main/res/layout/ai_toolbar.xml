@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/aiToolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/dark_suggestion_bg"
+    android:visibility="gone"
+    android:padding="8dp">
+
+    <!-- AI Toolbar Title -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="8dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_ai_chat"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AI Assistant"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/closeAiToolbar"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:contentDescription="Close"
+            android:padding="4dp" />
+    </LinearLayout>
+
+    <!-- AI Actions ScrollView -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Fix Grammar -->
+            <Button
+                android:id="@+id/btnFixGrammar"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="✓ Fix Grammar"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+            <!-- Formal -->
+            <Button
+                android:id="@+id/btnMakeFormal"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="👔 Formal"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+            <!-- Casual -->
+            <Button
+                android:id="@+id/btnMakeCasual"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="😊 Casual"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+            <!-- Shorten -->
+            <Button
+                android:id="@+id/btnShorten"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="⚡ Shorten"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+            <!-- Expand -->
+            <Button
+                android:id="@+id/btnExpand"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="📝 Expand"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+            <!-- Continue -->
+            <Button
+                android:id="@+id/btnContinue"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="→ Continue"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+            <!-- Translate -->
+            <Button
+                android:id="@+id/btnAiTranslate"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="🌐 Translate"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+            <!-- Smart Reply -->
+            <Button
+                android:id="@+id/btnSmartReply"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="💬 Reply"
+                android:textSize="12sp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                style="?android:attr/buttonBarButtonStyle" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Auto-Send Toggle -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="8dp"
+        android:paddingTop="8dp"
+        android:borderlessButtonStyle="@android:color/darker_gray">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Auto-send after AI"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+        <Switch
+            android:id="@+id/autoSendSwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.8"
+            android:scaleY="0.8" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Smart Keyboard</string>
+    <string name="keyboard_name">Smart AI Keyboard</string>
+    <string name="settings_title">Keyboard Settings</string>
+    <string name="enable_keyboard">Enable Smart Keyboard</string>
+    <string name="select_keyboard">Select Keyboard</string>
+    <string name="settings">Settings</string>
+</resources>
